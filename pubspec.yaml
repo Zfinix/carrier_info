@@ -1,6 +1,6 @@
 name: carrier_info
 description: Carrier Info gets networkType, networkGeneration, mobileCountryCode, mobileNetworkCode, and more from Android and iOS devices.
-version: 4.0.0
+version: 4.0.1
 homepage: https://github.com/Zfinix/carrier_info
 repository: https://github.com/Zfinix/carrier_info
 issue_tracker: https://github.com/Zfinix/carrier_info/issues
@@ -12,7 +12,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  meta: ^1.19.0
+  meta: ^1.18.0
 
 dev_dependencies:
   flutter_lints: ^6.0.0

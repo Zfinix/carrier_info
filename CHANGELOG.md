@@ -1,4 +1,10 @@
 
+## 4.0.1
+* Allow `meta` 1.18, so the package installs on Flutter 3.44 as intended
+* Test against Flutter 3.50 and Android Gradle Plugin 9.3.1. The minimum stays at Flutter 3.44
+* Android: use the current Gradle DSL in the plugin's `build.gradle`
+* Example: build with built-in Kotlin, move to `material_ui` and `cupertino_ui`, and drop CocoaPods. The example now needs Flutter 3.47
+
 ## 4.0.0
 * **BREAKING CHANGE**: Require Flutter 3.44, Dart 3.12, Android 7.0 (API 24) and iOS 13
 * **BREAKING CHANGE**: Talk to the platform through Pigeon instead of the `plugins.chizi.tech/carrier_info` method channel. Public models and defaults are unchanged, but tests that mocked the old channel need to mock the Pigeon channels

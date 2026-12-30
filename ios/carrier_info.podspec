@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'carrier_info'
-  s.version          = '4.0.0'
+  s.version          = '4.0.1'
   s.summary          = 'Carrier info for Flutter: network type, generation, and SIM details.'
   s.description      = <<-DESC
 Carrier Info gets network type, network generation, mobile country and network codes, and more from iOS and Android devices.
